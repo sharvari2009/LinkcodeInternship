@@ -1,0 +1,38 @@
+
+.card1 {
+    height: 250px;
+    width: 250px;
+    border-radius: 55px;
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+   border: 1px solid;
+}
+
+
+.card2 {
+    height: 150px;
+    width: 150px;
+    border: 12px solid white;
+    border-radius: 40px;
+    margin-top: 40px;
+    margin-left:40px;
+    display: center;
+   
+}
+.card3 {
+    height: 18px;
+    width: 18px;
+    margin-top:20px;
+     margin-left:120px;
+    border-radius: 50%;
+    background-color: white;    
+
+}
+.card4{
+    height: 85px;
+    width: 85px;
+    border: 12px solid white;
+    margin-top:-15px;
+    margin-left:20px;
+    margin-bottom:40px;
+    border-radius: 50%;
+}

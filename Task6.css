@@ -1,0 +1,74 @@
+.cardc1{
+     border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+#a{
+    border-radius: 40px;
+     border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+.cardc3{
+    border-radius:30%;
+     border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+.cardc4{
+    border-radius:100px;
+     border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+.cardc5{
+    border-top-right-radius:35%;
+     border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+.cardc6{
+    border-top-right-radius: 40%;
+    border-bottom-left-radius:60%;
+     border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+.cardc7{
+    border-radius: 50%;
+     border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+.cardc8{
+    border-top-left-radius: 60%;
+    border-top-right-radius: 60%;
+     border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+.cardc9{
+    border-width:33px;
+    border-top-color:red ;
+    border-left-color:blue;
+    border-right-color: yellow;
+    border-bottom-color: green;
+}
+.cardc10{
+     border: 25px solid;
+    border-top-color: red;
+    border-right-color: yellow;
+    border-bottom-color: green;
+    border-left-color: blue;
+
+    border-radius: 35px;
+
+}
