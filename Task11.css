@@ -1,0 +1,126 @@
+
+.s1{
+    height: 300px;
+    width: 300px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: relative;
+    left: 300px;
+    top: 50px;
+    background-color:rgb(255, 217, 0);
+}
+.s2{
+    height: 110px;
+    width: 60px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: relative;
+    margin-left: 170px;
+    margin-top:60px;
+    background-color: white;
+}
+.s3{
+     height: 110px;
+    width: 60px;
+    border: 1px solid;
+    border-radius: 50%;
+    position: relative;
+    margin-top: -115px;
+    margin-left: 60px;
+    background-color: white;
+}
+h1{
+   margin-left:300px;
+}
+.s4{
+    height:25px;
+    width:25px;
+    border: 1px solid ;
+    border-radius: 50%;
+    background-color: black;
+    margin-top: 60px;
+    margin-left:20px;
+    position: relative;
+    animation-name: box ;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;    
+}
+.s5{
+    height:25px;
+    width:25px;
+    border: 1px solid ;
+    border-radius: 50%;
+    background-color: black;
+    margin-top: 60px;
+    margin-left:20px;
+    position: relative;
+       animation-name: box;
+    animation-duration: 1s;
+    animation-iteration-count: infinite; 
+}
+.s6{
+    height: 50px;
+    width:100px;
+    border: 1px solid ;
+    border-radius: 50%;
+    background-color: red;
+    margin-top: 60px;
+    margin-left:90px;
+     position: relative;
+       animation-name: sharvari;
+    animation-duration: 1s;
+    animation-iteration-count: infinite; 
+}
+.s7{
+     height: 5px;
+    width:50px;
+    border: 1px solid ;
+    border-radius: 50%;
+    background-color: brown;
+    margin-top: -245px;
+    margin-left:60px;
+    position: relative;
+     animation-name: ring ;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;       
+}
+.s8{
+    height: 5px;
+    width:50px;
+    border: 1px solid ;
+    border-radius: 50%;
+    background-color: brown;
+    margin-top: -5px;
+    margin-left:180px;
+    position: relative;
+     animation-name: ring ;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;   
+}
+@keyframes ring{
+    0%{
+        top: -20px;
+    }
+    100%{
+        top:0px;
+    }
+}
+@keyframes box {
+    0%{
+        left:-20px;
+    }
+    100%{
+        left:0px;
+    }
+}
+@keyframes sharvari {
+    0%{
+        top: -30px;
+        transform:scaleY(1);
+    }
+    100%{
+        top:0px;
+         top: -30px;
+        transform: scaleY(2);
+    }
+}
