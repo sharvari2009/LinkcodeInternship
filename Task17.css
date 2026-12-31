@@ -1,0 +1,221 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+.parent {
+    width: 98%;
+    margin: 15px auto;
+    padding: 24px;
+    background-color: #f0f1ff;
+    border-radius: 25px;
+}
+
+#header {
+    height: 85px;
+    width: 100%;
+    background-color: rgb(20, 40, 100);
+    color: white;
+    display: flex;
+    border-radius: 10px 10px 0 0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#header h1 {
+    margin-left: 20px;
+}
+
+ul {
+    width: 450px;
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    font-size: 22px;
+}
+
+p {
+    color: black;
+}
+
+#welcome {
+    padding: 40px 16px 32px;
+    text-align: center;
+    color: purple;
+    font-size: larger;
+    background-color: white;
+}
+
+#welcome h1 {
+    margin-left: 0;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+#html {
+    flex: 1;
+    height: 130px;
+    background-color: rgb(217, 232, 252);
+    color: purple;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+#css {
+    flex: 1;
+    height: 130px;
+    background-color: rgb(238, 234, 253);
+    color: purple;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+#javascript {
+    flex: 1;
+    height: 130px;
+    background-color: rgb(249, 229, 240);
+    color: purple;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.cards h1 {
+    margin: 0 0 15px;
+}
+
+#footer {
+    height: 65px;
+    width: 100%;
+    background-color: rgb(20, 40, 100);
+    color: white;
+    display: flex;
+    border-radius: 0 0 15px 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+#footer h3 {
+    font-weight: normal;
+    font-size: 23px;
+}
+
+@media (max-width: 650px) {
+    #header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    ul {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+
+    .parent {
+        width: 96%;
+        padding: 15px;
+    }
+
+    #header {
+        height: auto;
+        padding: 20px;
+    }
+
+    ul {
+        width: 60%;
+        font-size: 16px;
+    }
+
+    #welcome {
+        padding: 30px 10px;
+        margin: 0;
+    }
+
+    .cards {
+        gap: 10px;
+    }
+
+    #html, #css, #javascript {
+        padding: 15px 5px;
+        height: auto;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+
+    .parent {
+        width: 95%;
+        padding: 10px;
+    }
+
+    #header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    #header h1 {
+        margin-left: 0;
+        font-size: 25px;
+    }
+
+    ul {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        font-size: 15px;
+    }
+
+    #welcome {
+        margin: 0;
+        padding: 25px 10px;
+    }
+
+    #welcome h1 {
+        font-size: 30px;
+    }
+
+    .cards {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    #html, #css, #javascript {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    #footer {
+        height: 60px;
+    }
+
+}
