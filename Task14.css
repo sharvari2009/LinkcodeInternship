@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(60deg, #34774d,yellow);
+    min-height: 100vh;
+    padding: 50px 25px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    color: #064b32;
+    margin-bottom: 45px;
+}
+
+.container {
+    display: grid;
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background-color: #9edfed;
+    padding: 25px;
+    border-radius: 10px;
+    transition: all 0.4s ease;
+    
+}
+
+.card h2 {
+    color: #155c3e;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #444;
+    font-size: 14px;
+}
+
+/* 1. Shadow Effect */
+.shadow:hover {
+    box-shadow: 0 10px 25px #ced1cf;
+}
+
+/* 2. Move Up Effect */
+.move:hover {
+    transform: translateY(-10px);
+}
+
+/* 3. Rotate Effect */
+.rotate:hover {
+    transform: rotate(15deg);
+}
+
+/* 4. Shrink Effect */
+.shrink:hover {
+    transform: scale(0.9);
+}
+
+/* 5. Grow Effect */
+.grow:hover {
+    transform: scale(1.1);
+}
+
+/* 6. Pulse Effect */
+.pulse:hover {
+    box-shadow: 0 0 20px #276b4b;
+    
+}
+.pulse {
+    transition: transform 0.2s ease-in-out;
+}
+
+.pulse:hover {
+    transform: scale(1.1);
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,33 @@
+nav{
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+nav{
+    height: 80px;
+    width:99%;
+    background-color: azure;
+    display:flex;
+    border-radius: 40px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 1px 6px 5px grey;
+    position: fixed;
+}
+h1{
+    margin-left: 20px;
+}
+ul{
+    width: 300px;
+    display:flex;
+    list-style:none;
+    justify-content: space-around;
+}
+button{
+    border-radius: 20px;
+    background-color: black;
+    color:white;
+    margin-right:20px;
+}
