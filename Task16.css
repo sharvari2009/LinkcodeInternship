@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 96%;
+    margin: 6px auto;
+    background-color: white;
+    padding: 0 10px 10px;
+}
+
+header {
+    height: 95px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    height: 38px;
+    width: 38px;
+    background-color: #222;
+    color: white;
+    clip-path: polygon(50% 0%, 90% 25%, 90% 75%, 50% 100%, 10% 75%, 10% 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.logo h2 {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    font-size: 8px;
+    letter-spacing: 1px;
+    color: gray;
+    margin-top: 3px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+nav li {
+    font-size: 12px;
+    color: #333;
+    cursor: pointer;
+}
+
+nav li:first-child {
+    color: #aaa;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.main-banner {
+    min-height: 330px;
+    position: relative;
+    background-image: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+.main-text {
+    position: relative;
+    z-index: 1;
+    padding: 30px 45px;
+}
+
+.main-text h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.main-text p {
+    font-size: 12px;
+    font-style: italic;
+    margin-bottom: 22px;
+}
+
+.main-text button {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+.main-text button:hover {
+    background-color: white;
+    color: black;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 16px;
+}
+
+.category {
+    position: relative;
+    min-height: 165px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.women {
+    background-image: url("https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=85");
+}
+
+.men {
+    background-image: url("https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=85");
+}
+
+.kids {
+    background-image: url("https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=600&q=85");
+}
+
+.accessories {
+    background-image: url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=85");
+}
+
+.category-text {
+    position: relative;
+    z-index: 1;
+}
+
+.category-text h2 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.category-text p {
+    font-size: 11px;
+    font-style: italic;
+}
+
+.category:hover .overlay {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+@media screen and (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .main-banner {
+        min-height: 350px;
+    }
+
+    .category {
+        min-height: 200px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .container {
+        width: 100%;
+        padding: 0 10px 10px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav li {
+        font-size: 11px;
+    }
+
+    .main-banner {
+        min-height: 300px;
+    }
+
+    .main-text {
+        padding: 20px;
+    }
+
+    .main-text h1 {
+        font-size: 26px;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .category {
+        min-height: 200px;
+    }
+
+}
